@@ -1,0 +1,45 @@
+[2026-12-04 11:13:12] [ERROR] Check Branch
+Понятно: Эта папка не является Git-репозиторием. Сначала инициализируйте его (пункт меню 'Инициализировать Git').
+Сырой вывод: fatal: not a git repository (or any of the parent directories): .git
+--------------------------------------------------
+[2026-12-04 11:13:31] [ERROR] Git Add All
+Понятно: Эта папка не является Git-репозиторием. Сначала инициализируйте его (пункт меню 'Инициализировать Git').
+Сырой вывод: fatal: not a git repository (or any of the parent directories): .git
+--------------------------------------------------
+[2026-12-04 11:13:33] [ERROR] Check Branch
+Понятно: Эта папка не является Git-репозиторием. Сначала инициализируйте его (пункт меню 'Инициализировать Git').
+Сырой вывод: fatal: not a git repository (or any of the parent directories): .git
+--------------------------------------------------
+[2026-12-04 11:13:37] [OK] Git Init
+Initialized empty Git repository in C:/Users/Пользователь/Desktop/утилита/.git/
+--------------------------------------------------
+[2026-12-04 11:13:41] [ERROR] Check Branch
+Понятно: Неизвестная ошибка Git. Детали:
+fatal: ambiguous argument 'HEAD': unknown revision or path not in the working tree.
+Use '--' to separate paths from revisions, like this:
+'git <command> [<revision>...] -- [<file>...]'
+Сырой вывод: fatal: ambiguous argument 'HEAD': unknown revision or path not in the working tree.
+Use '--' to separate paths from revisions, like this:
+'git <command> [<revision>...] -- [<file>...]'
+--------------------------------------------------
+[2026-12-04 11:14:42] [ERROR] Check Branch
+Понятно: Неизвестная ошибка Git. Детали:
+fatal: ambiguous argument 'HEAD': unknown revision or path not in the working tree.
+Use '--' to separate paths from revisions, like this:
+'git <command> [<revision>...] -- [<file>...]'
+Сырой вывод: fatal: ambiguous argument 'HEAD': unknown revision or path not in the working tree.
+Use '--' to separate paths from revisions, like this:
+'git <command> [<revision>...] -- [<file>...]'
+--------------------------------------------------
+[2026-12-04 11:18:01] [OK] Git Init
+Reinitialized existing Git repository in C:/Users/Пользователь/Desktop/утилита/.git/
+--------------------------------------------------
+[2026-12-04 11:18:03] [ERROR] Check Branch
+Понятно: Неизвестная ошибка Git. Детали:
+fatal: ambiguous argument 'HEAD': unknown revision or path not in the working tree.
+Use '--' to separate paths from revisions, like this:
+'git <command> [<revision>...] -- [<file>...]'
+Сырой вывод: fatal: ambiguous argument 'HEAD': unknown revision or path not in the working tree.
+Use '--' to separate paths from revisions, like this:
+'git <command> [<revision>...] -- [<file>...]'
+--------------------------------------------------
